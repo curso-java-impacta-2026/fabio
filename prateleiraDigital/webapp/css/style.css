@@ -1,0 +1,19 @@
+@charset "UTF-8";
+
+
+h1{
+	color:#ff00ff;
+	text-align: center;
+	font-family: Arial;
+}
+
+main{
+	width:100%;
+	margin:0 auto;
+}
+
+table{
+	border-collapse: collapse;
+	width:80%;
+	margin:0 auto;
+}
